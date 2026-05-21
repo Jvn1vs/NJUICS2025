@@ -1,5 +1,5 @@
 STUID = 231220000
-STUNAME = 张三
+STUNAME = jvn1vs
 
 # DO NOT modify the following code!!!
 
